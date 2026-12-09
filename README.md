@@ -1,6 +1,10 @@
+
+[![MM-CTR - Présentation du projet](https://img.youtube.com/vi/pwCp96ZiOHc/maxresdefault.jpg)](https://youtu.be/HAzcyTtwOkQ)
+
 # MM-CTR : prédiction multimodale du taux de clic (WWW 2025)
 
-Projet du module **Web Mining & LLMs** (Pr. El Habib Nfaoui), FSDM – Université Sidi Mohamed Ben Abdellah.  
+Projet du module **Web Mining & LLMs** (Pr. El Habib Nfaoui), FSDM – Université Sidi Mohamed Ben Abdellah.
+
 Réalisé par **Yahia Khroufi**.
 
 Challenge : [MM-CTR sur Codabench](https://www.codabench.org/competitions/5372/) · [page officielle](https://erel-mir.github.io/challenge/mmctr-track2/) · code de base : [reczoo/WWW2025_MMCTR_Challenge](https://github.com/reczoo/WWW2025_MMCTR_Challenge) (FuxiCTR).
@@ -10,25 +14,31 @@ Challenge : [MM-CTR sur Codabench](https://www.codabench.org/competitions/5372/)
 ## Approche
 
 **Task 1, embedding multimodal (128 d)**
+
 - Trois modalités par vidéo : texte **BERT** (768 d, fourni), image **CLIP RN50** (1024 d, fourni), et le titre chinois encodé par **multilingual-E5-base** (768 d, ajouté).
 - Chaque modalité est projetée en 128 d par un MLP. Un **gate** (softmax) calcule ensuite, pour chaque vidéo, le poids de chaque modalité.
 - Le gate est entraîné par **apprentissage contrastif (InfoNCE)** sur 3 M paires de vidéos consécutives des historiques d'entraînement. Il est entraîné séparément du modèle CTR (cascade), sans aucune donnée externe.
 - Il est comparé, avec le même **DIN imposé**, à cinq autres embeddings : l'embedding fourni, texte seul, image seule, concaténation + PCA, et poids fixes (1/3).
 
 **Task 2, modèle CTR TransDCN** (un seul réseau, entraîné de bout en bout)
+
 - Un **Transformer** (2 couches, 4 têtes) lit l'historique de 50 vidéos.
 - Une **attention cible** (comme DIN) résume l'historique par rapport à la vidéo candidate, avec une moyenne et le produit candidate × intérêt.
 - Un réseau **DCNv2** (3 couches de croisement) fonctionne en parallèle d'un MLP 1024-512-256.
 
 ## Données
+
 MicroLens_1M_x2, téléchargé depuis [ModelScope](https://modelscope.cn/datasets/reczoo/MicroLens_1M_x2) :
+
 - 6 155 540 interactions d'entraînement ;
 - 340 220 de validation ;
 - **343 025 de test (le test est utilisé en entier)** ;
 - 91 717 vidéos.
 
 ## Exécution
-Kaggle Notebook → *File › Import Notebook* → `MMCTR_Kaggle_Yahia_Khroufi.ipynb` → GPU + Internet activés → *Save & Run All*.  
+
+Kaggle Notebook → *File › Import Notebook* → `MMCTR_Kaggle_Yahia_Khroufi.ipynb` → GPU + Internet activés → *Save & Run All*.
+
 Pour n'entraîner que sur 50 % du train (le test reste complet), mettez `TRAIN_FRACTION = 0.5` dans la 1re cellule.
 
 | Fichier | Rôle |
@@ -65,4 +75,5 @@ Nom d'utilisateur Codabench : `yahia_khroufi` (soumission 1075573, phase *Never-
 Une version 2 de TransDCN (intérêt court et long terme, `MMCTR_v2_TransDCN_ameliore_Yahia_Khroufi.ipynb`) a obtenu 0.7873 en validation : moins bien que la version 1, qui reste la soumission principale.
 
 ## Licence
+
 MIT
