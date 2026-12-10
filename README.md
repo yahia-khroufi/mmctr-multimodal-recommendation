@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://youtu.be/HAzcyTtwOkQ">
+  <a href="https://youtu.be/HAzcyTtwOkQ" target="_blank">
     <img src="https://img.youtube.com/vi/HAzcyTtwOkQ/hqdefault.jpg"
-         alt="Vidéo de présentation du projet"
-         width="800">
+         alt="▶ Regarder la vidéo de présentation"
+         width="320">
   </a>
 </p>
 
