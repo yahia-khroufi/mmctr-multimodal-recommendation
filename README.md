@@ -1,6 +1,4 @@
-
-
-[![MM-CTR - Présentation du projet](https://img.youtube.com/vi/HAzcyTtwOkQ/maxresdefault.jpg)](https://youtu.be/HAzcyTtwOkQ)
+[![Voir la vidéo de présentation](https://img.youtube.com/vi/HAzcyTtwOkQ/maxresdefault.jpg)](https://youtu.be/HAzcyTtwOkQ)
 
 # MM-CTR : prédiction multimodale du taux de clic (WWW 2025)
 
