@@ -6,7 +6,6 @@
   </a>
 </p>
 
-# MM-CTR : prédiction multimodale du taux de clic
 # MM-CTR : prédiction multimodale du taux de clic (WWW 2025)
 
 Projet du module **Web Mining & LLMs** (Pr. El Habib Nfaoui), FSDM – Université Sidi Mohamed Ben Abdellah.
