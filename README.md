@@ -1,5 +1,12 @@
-[![Voir la vidéo de présentation](https://img.youtube.com/vi/HAzcyTtwOkQ/maxresdefault.jpg)](https://youtu.be/HAzcyTtwOkQ)
+<p align="center">
+  <a href="https://youtu.be/HAzcyTtwOkQ">
+    <img src="https://img.youtube.com/vi/HAzcyTtwOkQ/hqdefault.jpg"
+         alt="Vidéo de présentation du projet"
+         width="800">
+  </a>
+</p>
 
+# MM-CTR : prédiction multimodale du taux de clic
 # MM-CTR : prédiction multimodale du taux de clic (WWW 2025)
 
 Projet du module **Web Mining & LLMs** (Pr. El Habib Nfaoui), FSDM – Université Sidi Mohamed Ben Abdellah.
