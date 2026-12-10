@@ -1,9 +1,11 @@
 <p align="center">
   <a href="https://youtu.be/HAzcyTtwOkQ" target="_blank">
     <img src="https://img.youtube.com/vi/HAzcyTtwOkQ/hqdefault.jpg"
-         alt="▶ Regarder la vidéo de présentation"
-         width="320">
+         alt="Miniature vidéo YouTube MM-CTR"
+         width="240">
   </a>
+  <br>
+  <a href="https://youtu.be/HAzcyTtwOkQ">▶ Regarder la vidéo de présentation</a>
 </p>
 
 # MM-CTR : prédiction multimodale du taux de clic (WWW 2025)
@@ -79,6 +81,3 @@ Nom d'utilisateur Codabench : `yahia_khroufi` (soumission 1075573, phase *Never-
 
 Une version 2 de TransDCN (intérêt court et long terme, `MMCTR_v2_TransDCN_ameliore_Yahia_Khroufi.ipynb`) a obtenu 0.7873 en validation : moins bien que la version 1, qui reste la soumission principale.
 
-## Licence
-
-MIT
